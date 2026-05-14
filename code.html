@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Parachute | Pure Nourishment, Pure Heritage</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Noto+Serif:wght@600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#191c1e",
+                    "tertiary-fixed-dim": "#e9c176",
+                    "tertiary-fixed": "#ffdea5",
+                    "on-tertiary-fixed-variant": "#5d4201",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#fbd286",
+                    "tertiary": "#5c4200",
+                    "inverse-on-surface": "#eff1f3",
+                    "secondary-fixed-dim": "#59dad1",
+                    "on-secondary-fixed": "#00201e",
+                    "secondary-fixed": "#79f6ed",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c2c6d4",
+                    "surface-tint": "#015cb9",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#76f3ea",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#727784",
+                    "inverse-surface": "#2d3133",
+                    "surface-container": "#eceef0",
+                    "surface-container-high": "#e6e8ea",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-primary": "#ffffff",
+                    "primary-fixed": "#d7e3ff",
+                    "inverse-primary": "#aac7ff",
+                    "surface-container-low": "#f2f4f6",
+                    "surface-dim": "#d8dadc",
+                    "on-secondary-container": "#006f69",
+                    "on-surface": "#191c1e",
+                    "primary": "#00458d",
+                    "on-primary-container": "#c6d8ff",
+                    "surface": "#f7f9fb",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#001b3e",
+                    "background": "#f7f9fb",
+                    "tertiary-container": "#775919",
+                    "primary-fixed-dim": "#aac7ff",
+                    "on-primary-fixed-variant": "#00458e",
+                    "on-secondary-fixed-variant": "#00504c",
+                    "surface-variant": "#e0e3e5",
+                    "secondary": "#006a65",
+                    "primary-container": "#005cb9",
+                    "on-surface-variant": "#424752",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#261900",
+                    "surface-bright": "#f7f9fb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "stack-sm": "12px",
+                    "margin-desktop": "48px",
+                    "gutter": "24px",
+                    "stack-md": "24px",
+                    "container-max": "1280px",
+                    "stack-lg": "48px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-md": ["Noto Serif"],
+                    "headline-lg": ["Noto Serif"],
+                    "headline-xl": ["Noto Serif"],
+                    "headline-lg-mobile": ["Noto Serif"],
+                    "label-sm": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.04em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #F1F5F9;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-background selection:bg-primary/20">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-surface/95 dark:bg-surface-container-highest/95 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-margin-desktop h-20 max-w-container-max mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim tracking-tight">Parachute</div>
+<nav class="hidden md:flex items-center gap-gutter font-body-md text-body-md">
+<a class="text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-primary pb-1 transition-colors duration-300" href="#">Shop</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#">Benefits</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#">Heritage</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-300" href="#">Join Rewards</a>
+</nav>
+<div class="flex items-center gap-gutter">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors cursor-pointer active:scale-95 transition-transform">
+<span class="material-symbols-outlined">shopping_cart</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors cursor-pointer active:scale-95 transition-transform">
+<span class="material-symbols-outlined">person</span>
+</button>
+</div>
+</div>
+</header>
+<main class="pt-20">
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex items-center overflow-hidden bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 lg:grid-cols-2 items-center gap-stack-lg py-stack-lg">
+<div class="order-2 lg:order-1 flex flex-col gap-stack-md">
+<span class="inline-flex items-center px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label-md text-label-md w-fit">
+                        100% Pure &amp; Natural
+                    </span>
+<h1 class="font-headline-xl text-headline-xl text-primary max-w-xl">
+                        Nourishment from the Source. 100% Pure Coconut Oil.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        India's No. 1 hair oil for deep nourishment and natural shine. Trusted by generations for healthy, strong, and beautiful hair.
+                    </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<button class="px-8 py-3.5 bg-primary text-on-primary rounded-lg font-label-md text-label-md hover:bg-primary-container transition-all active:scale-95">
+                            Shop Now
+                        </button>
+<button class="px-8 py-3.5 border-2 border-secondary text-secondary rounded-lg font-label-md text-label-md hover:bg-secondary/5 transition-all active:scale-95">
+                            Learn More
+                        </button>
+</div>
+</div>
+<div class="order-1 lg:order-2 flex justify-center relative">
+<div class="absolute inset-0 bg-secondary-container/20 blur-3xl rounded-full -z-10 transform scale-75"></div>
+<img alt="Parachute 100% Pure Coconut Oil bottle" class="w-full max-w-md object-contain drop-shadow-2xl hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDnPCE7C9NB_kWkWx2NttwSg2t8mLT22SS1kroltOJ3SqM0nSDVEXmKgzlYXmdMjY62mjKNCgriHRI4fH6NupsjtjnGcMXRehuzF1y5EVnRZa1u_qSji64wqciMgVrzjW0ExxtlVHapscZ83F5Qbo8ScxFzTFMBeqOSfxh1GC8BcxtsyxJTi-o3xZAamggJKIF7ifMuU4dTAgnQWLYpxwCzsn-prU1IIHcyxQQ6PS6XzvyKU3fejmGLqC3CVPe2kcwJ0YArVe2Vkg4"/>
+</div>
+</div>
+</section>
+<!-- Product Benefits Grid -->
+<section class="py-stack-lg bg-surface">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">The Power of Purity</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Why millions of homes choose Parachute every day.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Benefit 1 -->
+<div class="bg-surface-container-lowest p-stack-md rounded-xl shadow-[0_4px_20px_-4px_rgba(0,92,185,0.08)] border border-surface-container-high hover:border-primary/20 transition-all flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">water_drop</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Deep Conditioning</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Penetrates 10 layers deep into the hair shaft to nourish and strengthen from within.</p>
+</div>
+<!-- Benefit 2 -->
+<div class="bg-surface-container-lowest p-stack-md rounded-xl shadow-[0_4px_20px_-4px_rgba(0,92,185,0.08)] border border-surface-container-high hover:border-primary/20 transition-all flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">spa</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">Scalp Health</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Cools and soothes the scalp while promoting a healthy environment for hair growth.</p>
+</div>
+<!-- Benefit 3 -->
+<div class="bg-surface-container-lowest p-stack-md rounded-xl shadow-[0_4px_20px_-4px_rgba(0,92,185,0.08)] border border-surface-container-high hover:border-primary/20 transition-all flex flex-col items-center text-center group">
+<div class="w-16 h-16 rounded-full bg-secondary-container flex items-center justify-center text-on-secondary-container mb-6 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-3xl">nature_people</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-3">All-Natural Purity</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Made from the finest coconuts, with no added parabens, chemicals, or sulfates.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Heritage Section -->
+<section class="py-stack-lg bg-primary-container relative overflow-hidden">
+<div class="absolute inset-0 opacity-10">
+<img class="w-full h-full object-cover" data-alt="A serene coconut palm grove at sunset with soft golden light filtering through the fronds, conveying a sense of natural origin and peaceful heritage. The scene is lush and tropical, emphasizing the organic source of the products." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOhBEFxFsc5Qyl6Efco48GtBMSyeqvwHezb41PK3YG8tJHysZKd4yqvfx7onQ9AKG63jPNDp6odbkWZCf7QeVgV6wgoMVqM6PdJ3x0mnzylZtphdrZ8ct-U8q0rxDLFg_anMtUHzTg5tMehJxL28mwMFD3XW__o-GZtCraq3qQ934VFT50VNJyW-Jn4alE21-3FYvsetnQwhc7Y7X1UlMcNi46c-SonTq8QiUGKmVEDpGCglqjjWKbKt76SOLKLZ56i7vqra-5fOk"/>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop relative z-10">
+<div class="max-w-2xl bg-surface-container-lowest/10 backdrop-blur-md p-stack-lg rounded-2xl border border-white/20">
+<h2 class="font-headline-xl text-headline-xl text-on-primary mb-6">The Parachute Legacy</h2>
+<p class="font-body-lg text-body-lg text-on-primary-container mb-8">
+                        For over decades, Parachute has been more than just a brand; it's a household tradition. From the sun-soaked coconut groves to our state-of-the-art purification process, we ensure that every drop of oil brings you the pure, untainted goodness of nature. We remain the trusted choice for generations, carrying forward the wisdom of our ancestors into modern wellness.
+                    </p>
+<button class="font-label-md text-label-md text-tertiary-fixed-dim hover:text-tertiary-fixed flex items-center gap-2 transition-all">
+                        Discover Our Story <span class="material-symbols-outlined">trending_flat</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Product Showcase -->
+<section class="py-stack-lg bg-surface-container-low">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="flex justify-between items-end mb-stack-lg">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary">Nourishment for Everyone</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Find the perfect size for your hair care routine.</p>
+</div>
+<a class="font-label-md text-label-md text-primary hover:underline underline-offset-4" href="#">View All Products</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Product 1 -->
+<div class="bg-white p-6 rounded-xl group hover:shadow-xl transition-shadow border border-transparent hover:border-outline-variant/30">
+<div class="relative aspect-[3/4] mb-4 bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-8">
+<div class="absolute inset-0 bg-secondary/5 group-hover:scale-150 transition-transform duration-700"></div>
+<img class="relative z-10 w-full h-full object-contain group-hover:scale-110 transition-transform" data-alt="Professional studio shot of a classic Parachute blue coconut oil bottle standing tall on a reflective white surface with soft blue ambient lighting. The atmosphere is clean, medical, and premium, highlighting the purity of the product." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCekVxqlSIKQkHs-_DgF38TkXnSAvIdGMc5euVw59TrmZloKF-fmnIdHZcalup4a0AEIW_zmTdRowZRTkil-UP2asayHbJh_nuCQvz20BD0rWfF2h4UaN24xPDrdfxQjX9-b06H3auwLby41zvB8DlS68o7O3oqJL5blUmOI7fxRBuJpe8ECvhLGV1bty7GoxT2Mz02C-zJcyB-W19o-cZheQYUG7gJqayqTuZf7z1_fxCNygRmmdJXoDEJqQN_WG1x327K8TBAUgY"/>
+<span class="absolute top-2 right-2 bg-primary text-on-primary text-[10px] font-bold px-2 py-1 rounded">BEST SELLER</span>
+</div>
+<h4 class="font-label-md text-label-md text-on-surface mb-1">600ml Super Saver Pack</h4>
+<div class="flex items-center gap-1 text-tertiary mb-3">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant ml-1">(2,450)</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-headline-md text-headline-md text-primary">₹325</span>
+<button class="p-2 bg-surface-container-high rounded-full hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="bg-white p-6 rounded-xl group hover:shadow-xl transition-shadow border border-transparent hover:border-outline-variant/30">
+<div class="relative aspect-[3/4] mb-4 bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-8">
+<div class="absolute inset-0 bg-secondary/5 group-hover:scale-150 transition-transform duration-700"></div>
+<img class="relative z-10 w-full h-full object-contain group-hover:scale-110 transition-transform" data-alt="A medium sized classic blue Parachute hair oil bottle presented in a clean beauty photography style. Soft high-key lighting creates a refreshing and nourishing mood with subtle blue-tinted shadows and a bright white background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0LkMm8yoCSJBT74D1wcGKLUo7VDTjm6wXWxu6jije7bD7pBBQ3D_zL1kCLjukcEwO342Col1COg0AYtb8dR9d1F0RBIjBvpwDCGyBqF5UsIfQ5r66aZGJuQbR1rqLClP7bdDshHgOWWIzd2sdKdwXX0D1C1JHHPvmGzrvq9Hzd-GHhaMZZmURsXu8z7zHHjIdH_TLKQYDDbeyjaHKbSYHEg-lkmMuGiGO0XjFx9Sbr6KdC_aMZN8id8RA710RjobFfoji5fVEbv0"/>
+</div>
+<h4 class="font-label-md text-label-md text-on-surface mb-1">200ml Daily Essentials</h4>
+<div class="flex items-center gap-1 text-tertiary mb-3">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 0;">star</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant ml-1">(1,820)</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-headline-md text-headline-md text-primary">₹110</span>
+<button class="p-2 bg-surface-container-high rounded-full hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product 3 -->
+<div class="bg-white p-6 rounded-xl group hover:shadow-xl transition-shadow border border-transparent hover:border-outline-variant/30">
+<div class="relative aspect-[3/4] mb-4 bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-8">
+<div class="absolute inset-0 bg-secondary/5 group-hover:scale-150 transition-transform duration-700"></div>
+<img class="relative z-10 w-full h-full object-contain group-hover:scale-110 transition-transform" data-alt="Travel size miniature Parachute blue coconut oil bottle. The image is captured with macro lens detail, showing the texture of the bottle against a clean, clinical white backdrop with a hint of coconut teal in the peripheral lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC0_MAFdZMEjIgCWH6En6R2PxYiP42gBWZHRyFrceyrCh7Vkag5A0O5ZKOQWAiEC-d3Ry6UPXuVBEoWP4NYbmDcD6X8K655E2Pbn5YABA_CMMtZv3gT-Xt6-KEUzZEyIBA5TmdyyGvMueajOkBtrsMa4wIEIjhnirJwLhWchOryASoAAXoglvXn5dJum2pF7BJe3IA9o8eGGVockdTbzTQMxbB8iZCN4dJDjk8KNL63OjR1HvILBaXAtdfhY3tY5M30Joix5TCD5M"/>
+</div>
+<h4 class="font-label-md text-label-md text-on-surface mb-1">100ml Travel Companion</h4>
+<div class="flex items-center gap-1 text-tertiary mb-3">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant ml-1">(940)</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-headline-md text-headline-md text-primary">₹60</span>
+<button class="p-2 bg-surface-container-high rounded-full hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="bg-white p-6 rounded-xl group hover:shadow-xl transition-shadow border border-transparent hover:border-outline-variant/30">
+<div class="relative aspect-[3/4] mb-4 bg-surface-container-low rounded-lg overflow-hidden flex items-center justify-center p-8">
+<div class="absolute inset-0 bg-secondary/5 group-hover:scale-150 transition-transform duration-700"></div>
+<img class="relative z-10 w-full h-full object-contain group-hover:scale-110 transition-transform" data-alt="Large family size bulk pack of Parachute coconut oil. The image is professional and authoritative, with crisp focus and bright airy lighting that underscores the brand's commitment to pure ingredients and health." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyi0qrrM-uVZEjLouwOcs6cjjM1SBsMhfrOoQt-KBCOetQS3OwLMJUsA-dp0WTuS1wNnLOdOruOBAWfR8w8dW8RRf6e9XqCYs_vO9VPokd8M4vqDpKjd0iElAdtLwD99Z3RI0pznDHNAW_WptDFQ-h-aCrgiYili52TEuK2XQhZZZg534zJ4sG8Yqdjo6-x7HW39D4YXl_wnchsLR3YgSuqBwokJMYs-hcVmjuXIuWfvea5yiC3iv_wk45s7nrJY6G-VPZ5MjpLwg"/>
+<span class="absolute top-2 right-2 bg-secondary text-on-secondary text-[10px] font-bold px-2 py-1 rounded">VALUE BUY</span>
+</div>
+<h4 class="font-label-md text-label-md text-on-surface mb-1">1 Litre Family Pack</h4>
+<div class="flex items-center gap-1 text-tertiary mb-3">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="text-label-sm font-label-sm text-on-surface-variant ml-1">(3,120)</span>
+</div>
+<div class="flex justify-between items-center">
+<span class="font-headline-md text-headline-md text-primary">₹540</span>
+<button class="p-2 bg-surface-container-high rounded-full hover:bg-primary hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined">add_shopping_cart</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Instagram/Community Feed -->
+<section class="py-stack-lg bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">#MyParachuteStory</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Join our community and share your nourishment journey.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-4">
+<div class="aspect-square rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A candid lifestyle shot of a woman with long, shiny, healthy dark hair laughing in a garden. The sunlight is warm and golden, highlighting the natural luster of her hair, suggesting the results of using Parachute coconut oil." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS02Ns8ojI4UuCwZ2Vk3nz1eY1HJ4zCdiRNJlMLnSAIZhZxsqWN2qcp_EgFdCRIwv11bBRINEydI2XXhH-3cLQXltTM2Xx-EggIaBvb6-RGF4MF1zZHyTgKIOdMMJnEdx0qmzhadN5qPMT-MIwj1obz36SOZZWjJanBR5axfelW1aNuivnSiN5lXknw2dwIWpIt7LZq8qSzH9djDCCS4r3AMKIW4HbibhAPgi64dPpP_IZsKIokr3Hm0PG78sbLjYJ26DBQ8qKzsE"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl">favorite</span>
+</div>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden relative group">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Overhead flat lay of a self-care routine featuring a Parachute bottle, a wooden comb, and fresh coconut slices on a clean white linen surface. The composition is artistic and minimalist, reflecting a modern wellness aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT_pQOBDDe77fLFAsEeSOBKC0osydCUHrioyQmyG10tZoiVrx_iao95KjohJ6jNT8K-4X8ypkg-uvUpaKwRtXgX_MJiAKXAl41RVYd26orCuhrk1dpZLPC-ic4TsiPYJFZOoxrIU2kDeJHNrVM46RTeosAwRASpCVySmUFtXeB8221hodzg0GFkOnCYUZF78k9yHMmMwHVnu1Rc-xjjiKMbRXFsDVkF2M5dLbz_-OJxrq7OwQcerzEhGSx0I5UXuvfxA7-U69Ij4o"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl">favorite</span>
+</div>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden relative group hidden md:block">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A close-up shot of a person's hands applying clear coconut oil to the ends of long, healthy hair. The focus is sharp, capturing the nourishment and shine, set against a bright, airy background that feels pure and refreshing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZV-zbjqOK7VGpaY1_vdQuCVPtNfQ5Aj48iCA_8-sx7wzYg3HkLODc_uWi5mXUJdD_GWqjKxzckCAedjj5sspsBJbUBNnVq-NPi27U0yYq7iEzdXRgc5FMtCK2iSEvbYYZbbds0se1C98syWKg2Ayzq4oAlEuzN_2il7Xxk0M71bfyRQMw0yrD8J7tNqoshAAITs-LQKMWBQaYA-HxI2AyijU3yGPUEaVoOUFEswjVwlWmRXsolOAxd4zj8ADt0yX3Bly6rtYlMOg"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl">favorite</span>
+</div>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden relative group hidden md:block">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A modern, high-end bathroom vanity with a Parachute oil bottle placed elegantly alongside other natural beauty products. The lighting is soft and flattering, creating a premium 'clean beauty' vibe for the brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsVnB5CpjDN_7slN87bEdeSgrnkaQn80IfdHJQeqtZD5yPr_nsLHkN_bOj_zPdjP1UOC677fFTqgfOaSJFs2VUhYc48eHxpBu3Mgvuqghvf5fB296CyqnvR01DIp3u10DYlPF5veKq2nIzPQ9L4bH9jrCXKSfg4TRtl13kBfh72DKMqEKE96OMNWw6ckt-Yk9r4DvKlD8e7b49vu4yyIlBeSICBWT4NHXKxtoirWcSyhJ1VfWNWrZBuNDstp6PCpkKlX10B4RwbE0"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl">favorite</span>
+</div>
+</div>
+<div class="aspect-square rounded-xl overflow-hidden relative group hidden lg:block">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="An artistic shot of halves of fresh coconuts with splashes of clear oil, communicating the 100% natural and pure ingredients of Parachute hair oil. The color palette is composed of crisp whites, greens, and clear blues." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwUJUNS6puLWDAYk42NvPVAwr-kU5rkrjDUPNZibvji66fNLJdftQdz6yC6pM8s2hfz53MuL8Zb5GLY1z8DPyuIX6x6DWYxHBuHWqXJgFyTPoXnfmCw69yj-Q6zPwya7Q8FV9JDSLl7YNDHjOQybqXSlblAUiDzo4vsMCubdk3JkJipuAlMuN0bH5eHNGWUbgX4Ivb5Zxtau1QhpN_ib212ThiIiTTvI_nVqFbGE5_k-LC9vm-jDvt1N_Zm41ZqDV93s_Km2QbtT0"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-3xl">favorite</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-surface-container-low dark:bg-inverse-surface border-t border-outline-variant dark:border-outline">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:flex lg:justify-between items-start px-margin-desktop gap-stack-lg max-w-container-max mx-auto font-label-md text-label-md text-on-surface dark:text-inverse-on-surface">
+<div class="flex flex-col gap-4">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">Parachute</div>
+<p class="max-w-xs font-body-md text-body-md text-on-surface-variant dark:text-surface-variant">
+                    Bringing you the pure nourishment of coconuts for over 30 years. Trusted by generations for beautiful, healthy hair.
+                </p>
+<div class="flex gap-4 mt-2">
+<button class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined text-lg">share</span>
+</button>
+<button class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined text-lg">public</span>
+</button>
+<button class="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center hover:bg-primary hover:text-white transition-all">
+<span class="material-symbols-outlined text-lg">mail</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md font-bold uppercase tracking-widest text-primary">Quick Links</h4>
+<div class="flex flex-col gap-2">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed underline-offset-4 hover:underline cursor-pointer transition-all" href="#">Sustainability</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed underline-offset-4 hover:underline cursor-pointer transition-all" href="#">Track Order</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed underline-offset-4 hover:underline cursor-pointer transition-all" href="#">Ingredients</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed underline-offset-4 hover:underline cursor-pointer transition-all" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-secondary dark:hover:text-secondary-fixed underline-offset-4 hover:underline cursor-pointer transition-all" href="#">Terms</a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h4 class="font-label-md text-label-md font-bold uppercase tracking-widest text-primary">Stay Updated</h4>
+<p class="text-on-surface-variant dark:text-surface-variant mb-2">Subscribe for exclusive offers and hair care tips.</p>
+<div class="flex">
+<input class="bg-white border border-outline-variant px-4 py-2 rounded-l-lg focus:ring-1 focus:ring-primary focus:border-primary outline-none w-full" placeholder="Your email" type="email"/>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-r-lg font-label-md text-label-md">Join</button>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center border-t border-outline-variant pt-8 max-w-container-max mx-auto font-label-sm text-label-sm text-on-surface-variant">
+            © 2024 Parachute Advansed. Pure Nourishment, Pure Heritage.
+        </div>
+</footer>
+</body></html>

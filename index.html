@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parachute | Scroll Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Serif:wght@600;700&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-background": "#191c1e",
+                    "tertiary-fixed-dim": "#e9c176",
+                    "tertiary-fixed": "#ffdea5",
+                    "on-tertiary-fixed-variant": "#5d4201",
+                    "on-secondary": "#ffffff",
+                    "on-tertiary-container": "#fbd286",
+                    "tertiary": "#5c4200",
+                    "inverse-on-surface": "#eff1f3",
+                    "secondary-fixed-dim": "#59dad1",
+                    "on-secondary-fixed": "#00201e",
+                    "secondary-fixed": "#79f6ed",
+                    "error-container": "#ffdad6",
+                    "outline-variant": "#c2c6d4",
+                    "surface-tint": "#015cb9",
+                    "on-error": "#ffffff",
+                    "secondary-container": "#76f3ea",
+                    "on-error-container": "#93000a",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#727784",
+                    "inverse-surface": "#2d3133",
+                    "surface-container": "#eceef0",
+                    "surface-container-high": "#e6e8ea",
+                    "surface-container-highest": "#e0e3e5",
+                    "on-primary": "#ffffff",
+                    "primary-fixed": "#d7e3ff",
+                    "inverse-primary": "#aac7ff",
+                    "surface-container-low": "#f2f4f6",
+                    "surface-dim": "#d8dadc",
+                    "on-secondary-container": "#006f69",
+                    "on-surface": "#191c1e",
+                    "primary": "#00458d",
+                    "on-primary-container": "#c6d8ff",
+                    "surface": "#f7f9fb",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#001b3e",
+                    "background": "#f7f9fb",
+                    "tertiary-container": "#775919",
+                    "primary-fixed-dim": "#aac7ff",
+                    "on-primary-fixed-variant": "#00458e",
+                    "on-secondary-fixed-variant": "#00504c",
+                    "surface-variant": "#e0e3e5",
+                    "secondary": "#006a65",
+                    "primary-container": "#005cb9",
+                    "on-surface-variant": "#424752",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-fixed": "#261900",
+                    "surface-bright": "#f7f9fb"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "stack-sm": "12px",
+                    "margin-desktop": "48px",
+                    "gutter": "24px",
+                    "stack-md": "24px",
+                    "container-max": "1280px",
+                    "stack-lg": "48px",
+                    "base": "8px"
+            },
+            "fontFamily": {
+                    "body-md": ["Plus Jakarta Sans"],
+                    "label-md": ["Plus Jakarta Sans"],
+                    "body-lg": ["Plus Jakarta Sans"],
+                    "headline-md": ["Noto Serif"],
+                    "headline-lg": ["Noto Serif"],
+                    "headline-xl": ["Noto Serif"],
+                    "headline-lg-mobile": ["Noto Serif"],
+                    "label-sm": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.02em", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "1.2", "letterSpacing": "0.04em", "fontWeight": "500"}]
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body>
+    <nav class="fixed top-0 left-0 w-full z-[100] px-margin-desktop py-6 backdrop-blur-lg bg-transparent border-b border-white/5 transition-all duration-700">
+        <div class="max-w-container-max mx-auto flex justify-between items-center">
+            <div class="text-xl font-bold tracking-[0.2em] text-white drop-shadow-md">PARACHUTE</div>
+            <div class="hidden md:flex items-center gap-12">
+                <a href="#benefits" class="text-[10px] uppercase tracking-[0.3em] font-bold text-white/90 hover:text-white transition-colors drop-shadow-md">Benefits</a>
+                <a href="#heritage" class="text-[10px] uppercase tracking-[0.3em] font-bold text-white/90 hover:text-white transition-colors drop-shadow-md">Heritage</a>
+                <a href="#shop" class="text-[10px] uppercase tracking-[0.3em] font-bold text-white/90 hover:text-white transition-colors drop-shadow-md">Shop</a>
+                <a href="#community" class="text-[10px] uppercase tracking-[0.3em] font-bold text-white/90 hover:text-white transition-colors drop-shadow-md">Community</a>
+            </div>
+            <button class="bg-white text-black px-8 py-3 rounded-full text-[10px] font-bold uppercase tracking-widest hover:bg-primary hover:text-white transition-all shadow-2xl">Shop Now</button>
+        </div>
+    </nav>
+
+    <div class="loader-overlay" id="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <p class="text-[10px] tracking-[0.5em] uppercase mt-4 text-white/40">Pure Nourishment</p>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <div class="animation-trigger">
+            <section class="hero-canvas-container">
+                <canvas id="scroll-canvas"></canvas>
+                <div class="content-overlay">
+                    <div class="scroll-indicator">
+                        <span class="text-[10px] tracking-[0.5em] uppercase text-white/30">Explore the Purity</span>
+                        <div class="line"></div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Elegant Brand Content -->
+        <div class="font-body-md text-on-background selection:bg-primary/20 bg-surface">
+            <!-- Product Benefits Grid -->
+            <section id="benefits" class="py-32 bg-surface">
+                <div class="max-w-container-max mx-auto px-margin-desktop">
+                    <div class="text-center mb-24">
+                        <h2 class="font-headline-lg text-headline-lg text-primary mb-4">The Power of Purity</h2>
+                        <div class="w-12 h-1 bg-primary/20 mx-auto mb-6"></div>
+                        <p class="font-body-md text-body-md text-on-surface-variant max-w-xl mx-auto">Why millions of homes choose Parachute every day for their natural wellness journey.</p>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                        <!-- Benefit 1 -->
+                        <div class="bg-surface-container-lowest p-12 rounded-3xl shadow-[0_32px_64px_-12px_rgba(0,0,0,0.05)] border border-surface-container-high transition-all hover:-translate-y-2 duration-500 text-center">
+                            <div class="w-16 h-16 rounded-2xl bg-secondary-container flex items-center justify-center text-on-secondary-container mb-8 mx-auto">
+                                <span class="material-symbols-outlined text-3xl">water_drop</span>
+                            </div>
+                            <h3 class="font-headline-md text-headline-md text-primary mb-4">Deep Conditioning</h3>
+                            <p class="font-body-md text-body-md text-on-surface-variant">Penetrates 10 layers deep into the hair shaft to nourish and strengthen from within.</p>
+                        </div>
+                        <!-- Benefit 2 -->
+                        <div class="bg-surface-container-lowest p-12 rounded-3xl shadow-[0_32px_64px_-12px_rgba(0,0,0,0.05)] border border-surface-container-high transition-all hover:-translate-y-2 duration-500 text-center">
+                            <div class="w-16 h-16 rounded-2xl bg-secondary-container flex items-center justify-center text-on-secondary-container mb-8 mx-auto">
+                                <span class="material-symbols-outlined text-3xl">spa</span>
+                            </div>
+                            <h3 class="font-headline-md text-headline-md text-primary mb-4">Scalp Health</h3>
+                            <p class="font-body-md text-body-md text-on-surface-variant">Cools and soothes the scalp while promoting a healthy environment for hair growth.</p>
+                        </div>
+                        <!-- Benefit 3 -->
+                        <div class="bg-surface-container-lowest p-12 rounded-3xl shadow-[0_32px_64px_-12px_rgba(0,0,0,0.05)] border border-surface-container-high transition-all hover:-translate-y-2 duration-500 text-center">
+                            <div class="w-16 h-16 rounded-2xl bg-secondary-container flex items-center justify-center text-on-secondary-container mb-8 mx-auto">
+                                <span class="material-symbols-outlined text-3xl">nature_people</span>
+                            </div>
+                            <h3 class="font-headline-md text-headline-md text-primary mb-4">All-Natural Purity</h3>
+                            <p class="font-body-md text-body-md text-on-surface-variant">Made from the finest coconuts, with no added parabens, chemicals, or sulfates.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Heritage Section -->
+            <section id="heritage" class="py-32 bg-primary-container relative overflow-hidden">
+                <div class="absolute inset-0 opacity-10">
+                    <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOhBEFxFsc5Qyl6Efco48GtBMSyeqvwHezb41PK3YG8tJHysZKd4yqvfx7onQ9AKG63jPNDp6odbkWZCf7QeVgV6wgoMVqM6PdJ3x0mnzylZtphdrZ8ct-U8q0rxDLFg_anMtUHzTg5tMehJxL28mwMFD3XW__o-GZtCraq3qQ934VFT50VNJyW-Jn4alE21-3FYvsetnQwhc7Y7X1UlMcNi46c-SonTq8QiUGKmVEDpGCglqjjWKbKt76SOLKLZ56i7vqra-5fOk"/>
+                </div>
+                <div class="max-w-container-max mx-auto px-margin-desktop relative z-10">
+                    <div class="max-w-2xl bg-surface-container-lowest/10 backdrop-blur-2xl p-16 rounded-3xl border border-white/10">
+                        <h2 class="font-headline-xl text-headline-xl text-on-primary mb-8">The Parachute Legacy</h2>
+                        <p class="font-body-lg text-body-lg text-on-primary-container mb-10 leading-relaxed">
+                            For over decades, Parachute has been more than just a brand; it's a household tradition. From the sun-soaked coconut groves to our state-of-the-art purification process, we ensure that every drop of oil brings you the pure, untainted goodness of nature.
+                        </p>
+                        <button class="font-label-md text-label-md text-tertiary-fixed-dim hover:text-tertiary-fixed flex items-center gap-3 transition-all tracking-widest uppercase text-[10px] font-bold">
+                            Discover Our Story <span class="material-symbols-outlined">trending_flat</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Product Showcase -->
+            <section id="shop" class="py-32 bg-surface-container-low">
+                <div class="max-w-container-max mx-auto px-margin-desktop">
+                    <div class="flex justify-between items-end mb-20">
+                        <div>
+                            <h2 class="font-headline-lg text-headline-lg text-primary">Nourishment for Everyone</h2>
+                            <p class="font-body-md text-body-md text-on-surface-variant mt-2">Find the perfect size for your hair care routine.</p>
+                        </div>
+                        <a class="font-label-md text-label-md text-primary hover:underline underline-offset-8 uppercase tracking-widest text-[10px] font-bold" href="#">View All Collection</a>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <!-- Product 1 -->
+                        <div class="bg-white p-8 rounded-3xl group hover:shadow-2xl transition-all duration-700 border border-transparent hover:border-outline-variant/10">
+                            <div class="relative aspect-[3/4] mb-8 bg-surface-container-low rounded-2xl overflow-hidden flex items-center justify-center p-12">
+                                <div class="absolute inset-0 bg-secondary/5 group-hover:scale-150 transition-transform duration-1000"></div>
+                                <img class="relative z-10 w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCekVxqlSIKQkHs-_DgF38TkXnSAvIdGMc5euVw59TrmZloKF-fmnIdHZcalup4a0AEIW_zmTdRowZRTkil-UP2asayHbJh_nuCQvz20BD0rWfF2h4UaN24xPDrdfxQjX9-b06H3auwLby41zvB8DlS68o7O3oqJL5blUmOI7fxRBuJpe8ECvhLGV1bty7GoxT2Mz02C-zJcyB-W19o-cZheQYUG7gJqayqTuZf7z1_fxCNygRmmdJXoDEJqQN_WG1x327K8TBAUgY"/>
+                                <span class="absolute top-4 right-4 bg-primary text-on-primary text-[8px] font-bold px-3 py-1.5 rounded-full tracking-widest uppercase">Best Seller</span>
+                            </div>
+                            <h4 class="font-label-md text-label-md text-on-surface mb-2">600ml Super Saver</h4>
+                            <div class="flex items-center gap-1 text-tertiary mb-6">
+                                <span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+                                <span class="material-symbols-outlined text-xs" style="font-variation-settings: 'FILL' 1;">star</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">₹325</span>
+                                <button class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-all shadow-lg">
+                                    <span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Product 2-4 would be repeated here with same elegant styling... (omitted for brevity in replace call, keeping original structure) -->
+                        <!-- Product 2 -->
+                        <div class="bg-white p-8 rounded-3xl group hover:shadow-2xl transition-all duration-700 border border-transparent hover:border-outline-variant/10">
+                            <div class="relative aspect-[3/4] mb-8 bg-surface-container-low rounded-2xl overflow-hidden flex items-center justify-center p-12">
+                                <div class="absolute inset-0 bg-secondary/5 group-hover:scale-150 transition-transform duration-1000"></div>
+                                <img class="relative z-10 w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0LkMm8yoCSJBT74D1wcGKLUo7VDTjm6wXWxu6jije7bD7pBBQ3D_zL1kCLjukcEwO342Col1COg0AYtb8dR9d1F0RBIjBvpwDCGyBqF5UsIfQ5r66aZGJuQbR1rqLClP7bdDshHgOWWIzd2sdKdwXX0D1C1JHHPvmGzrvq9Hzd-GHhaMZZmURsXu8z7zHHjIdH_TLKQYDDbeyjaHKbSYHEg-lkmMuGiGO0XjFx9Sbr6KdC_aMZN8id8RA710RjobFfoji5fVEbv0"/>
+                            </div>
+                            <h4 class="font-label-md text-label-md text-on-surface mb-2">200ml Essentials</h4>
+                            <div class="flex justify-between items-center mt-auto">
+                                <span class="text-2xl font-bold text-primary">₹110</span>
+                                <button class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-all shadow-lg">
+                                    <span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Product 3 -->
+                        <div class="bg-white p-8 rounded-3xl group hover:shadow-2xl transition-all duration-700 border border-transparent hover:border-outline-variant/10">
+                            <div class="relative aspect-[3/4] mb-8 bg-surface-container-low rounded-2xl overflow-hidden flex items-center justify-center p-12">
+                                <div class="absolute inset-0 bg-secondary/5 group-hover:scale-150 transition-transform duration-1000"></div>
+                                <img class="relative z-10 w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC0_MAFdZMEjIgCWH6En6R2PxYiP42gBWZHRyFrceyrCh7Vkag5A0O5ZKOQWAiEC-d3Ry6UPXuVBEoWP4NYbmDcD6X8K655E2Pbn5YABA_CMMtZv3gT-Xt6-KEUzZEyIBA5TmdyyGvMueajOkBtrsMa4wIEIjhnirJwLhWchOryASoAAXoglvXn5dJum2pF7BJe3IA9o8eGGVockdTbzTQMxbB8iZCN4dJDjk8KNL63OjR1HvILBaXAtdfhY3tY5M30Joix5TCD5M"/>
+                            </div>
+                            <h4 class="font-label-md text-label-md text-on-surface mb-2">100ml Travel Companion</h4>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">₹60</span>
+                                <button class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-all shadow-lg">
+                                    <span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Product 4 -->
+                        <div class="bg-white p-8 rounded-3xl group hover:shadow-2xl transition-all duration-700 border border-transparent hover:border-outline-variant/10">
+                            <div class="relative aspect-[3/4] mb-8 bg-surface-container-low rounded-2xl overflow-hidden flex items-center justify-center p-12">
+                                <div class="absolute inset-0 bg-secondary/5 group-hover:scale-150 transition-transform duration-1000"></div>
+                                <img class="relative z-10 w-full h-full object-contain group-hover:scale-110 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyi0qrrM-uVZEjLouwOcs6cjjM1SBsMhfrOoQt-KBCOetQS3OwLMJUsA-dp0WTuS1wNnLOdOruOBAWfR8w8dW8RRf6e9XqCYs_vO9VPokd8M4vqDpKjd0iElAdtLwD99Z3RI0pznDHNAW_WptDFQ-h-aCrgiYili52TEuK2XQhZZZg534zJ4sG8Yqdjo6-x7HW39D4YXl_wnchsLR3YgSuqBwokJMYs-hcVmjuXIuWfvea5yiC3iv_wk45s7nrJY6G-VPZ5MjpLwg"/>
+                                <span class="absolute top-4 right-4 bg-secondary text-on-secondary text-[8px] font-bold px-3 py-1.5 rounded-full tracking-widest uppercase">Value Buy</span>
+                            </div>
+                            <h4 class="font-label-md text-label-md text-on-surface mb-2">1 Litre Family Pack</h4>
+                            <div class="flex justify-between items-center">
+                                <span class="text-2xl font-bold text-primary">₹540</span>
+                                <button class="w-12 h-12 bg-surface-container-high rounded-full flex items-center justify-center hover:bg-primary hover:text-white transition-all shadow-lg">
+                                    <span class="material-symbols-outlined text-xl">add_shopping_cart</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Instagram/Community Feed -->
+            <section id="community" class="py-32 bg-surface-container-lowest">
+                <div class="max-w-container-max mx-auto px-margin-desktop">
+                    <div class="text-center mb-20">
+                        <h2 class="font-headline-lg text-headline-lg text-primary mb-4">#MyParachuteStory</h2>
+                        <p class="font-body-md text-body-md text-on-surface-variant max-w-lg mx-auto">Join our community and share your nourishment journey with pure natural care.</p>
+                    </div>
+                    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+                        <div class="aspect-square rounded-3xl overflow-hidden relative group">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS02Ns8ojI4UuCwZ2Vk3nz1eY1HJ4zCdiRNJlMLnSAIZhZxsqWN2qcp_EgFdCRIwv11bBRINEydI2XXhH-3cLQXltTM2Xx-EggIaBvb6-RGF4MF1zZHyTgKIOdMMJnEdx0qmzhadN5qPMT-MIwj1obz36SOZZWjJanBR5axfelW1aNuivnSiN5lXknw2dwIWpIt7LZq8qSzH9djDCCS4r3AMKIW4HbibhAPgi64dPpP_IZsKIokr3Hm0PG78sbLjYJ26DBQ8qKzsE"/>
+                            <div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <span class="material-symbols-outlined text-white text-3xl">favorite</span>
+                            </div>
+                        </div>
+                        <div class="aspect-square rounded-3xl overflow-hidden relative group">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDT_pQOBDDe77fLFAsEeSOBKC0osydCUHrioyQmyG10tZoiVrx_iao95KjohJ6jNT8K-4X8ypkg-uvUpaKwRtXgX_MJiAKXAl41RVYd26orCuhrk1dpZLPC-ic4TsiPYJFZOoxrIU2kDeJHNrVM46RTeosAwRASpCVySmUFtXeB8221hodzg0GFkOnCYUZF78k9yHMmMwHVnu1Rc-xjjiKMbRXFsDVkF2M5dLbz_-OJxrq7OwQcerzEhGSx0I5UXuvfxA7-U69Ij4o"/>
+                            <div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <span class="material-symbols-outlined text-white text-3xl">favorite</span>
+                            </div>
+                        </div>
+                        <div class="aspect-square rounded-3xl overflow-hidden relative group hidden md:block">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZV-zbjqOK7VGpaY1_vdQuCVPtNfQ5Aj48iCA_8-sx7wzYg3HkLODc_uWi5mXUJdD_GWqjKxzckCAedjj5sspsBJbUBNnVq-NPi27U0yYq7iEzdXRgc5FMtCK2iSEvbYYZbbds0se1C98syWKg2Ayzq4oAlEuzN_2il7Xxk0M71bfyRQMw0yrD8J7tNqoshAAITs-LQKMWBQaYA-HxI2AyijU3yGPUEaVoOUFEswjVwlWmRXsolOAxd4zj8ADt0yX3Bly6rtYlMOg"/>
+                            <div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <span class="material-symbols-outlined text-white text-3xl">favorite</span>
+                            </div>
+                        </div>
+                        <div class="aspect-square rounded-3xl overflow-hidden relative group hidden md:block">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsVnB5CpjDN_7slN87bEdeSgrnkaQn80IfdHJQeqtZD5yPr_nsLHkN_bOj_zPdjP1UOC677fFTqgfOaSJFs2VUhYc48eHxpBu3Mgvuqghvf5fB296CyqnvR01DIp3u10DYlPF5veKq2nIzPQ9L4bH9jrCXKSfg4TRtl13kBfh72DKMqEKE96OMNWw6ckt-Yk9r4DvKlD8e7b49vu4yyIlBeSICBWT4NHXKxtoirWcSyhJ1VfWNWrZBuNDstp6PCpkKlX10B4RwbE0"/>
+                            <div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <span class="material-symbols-outlined text-white text-3xl">favorite</span>
+                            </div>
+                        </div>
+                        <div class="aspect-square rounded-3xl overflow-hidden relative group hidden lg:block">
+                            <img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-1000" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwUJUNS6puLWDAYk42NvPVAwr-kU5rkrjDUPNZibvji66fNLJdftQdz6yC6pM8s2hfz53MuL8Zb5GLY1z8DPyuIX6x6DWYxHBuHWqXJgFyTPoXnfmCw69yj-Q6zPwya7Q8FV9JDSLl7YNDHjOQybqXSlblAUiDzo4vsMCubdk3JkJipuAlMuN0bH5eHNGWUbgX4Ivb5Zxtau1QhpN_ib212ThiIiTTvI_nVqFbGE5_k-LC9vm-jDvt1N_Zm41ZqDV93s_Km2QbtT0"/>
+                            <div class="absolute inset-0 bg-primary/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                                <span class="material-symbols-outlined text-white text-3xl">favorite</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- Elegant Footer -->
+        <footer class="bg-surface-container-high py-24 border-t border-outline-variant/30">
+            <div class="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-16">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="text-2xl font-bold tracking-[0.2em] text-primary mb-8">PARACHUTE</div>
+                    <p class="font-body-md text-on-surface-variant max-w-sm leading-relaxed">
+                        Pure natural nourishment for generations. We are committed to bringing you the finest coconut care for beautiful, healthy hair.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-[10px] uppercase tracking-[0.3em] font-bold text-primary mb-8">Discover</h4>
+                    <ul class="flex flex-col gap-4 text-sm text-on-surface-variant">
+                        <li><a href="#" class="hover:text-primary transition-colors">Our Story</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Sustainability</a></li>
+                        <li><a href="#" class="hover:text-primary transition-colors">Purity Process</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-[10px] uppercase tracking-[0.3em] font-bold text-primary mb-8">Stay Pure</h4>
+                    <p class="text-xs text-on-surface-variant mb-6">Join our mailing list for pure nourishment tips.</p>
+                    <div class="flex border-b border-primary/20 pb-2">
+                        <input type="email" placeholder="Email Address" class="bg-transparent border-none text-sm outline-none w-full"/>
+                        <button class="material-symbols-outlined text-primary">trending_flat</button>
+                    </div>
+                </div>
+            </div>
+            <div class="max-w-container-max mx-auto px-margin-desktop mt-24 pt-8 border-t border-outline-variant/10 text-center">
+                <p class="text-[10px] uppercase tracking-[0.2em] text-on-surface-variant/50">© 2024 Parachute Advansed. All Rights Reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
